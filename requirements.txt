@@ -7,7 +7,7 @@ fairscale
 sentencepiece
 gradio==4.19.0
 packaging
-transformers==4.46.2
+transformers==5.3.0
 diffusers==0.34.0
 pyyaml
 pathlib
